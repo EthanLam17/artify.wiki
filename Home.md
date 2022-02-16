@@ -1,4 +1,4 @@
-Welcome to the artify wiki!
+Welcome to the Artify Wiki!
 
 # Artify Design Documents
 [Artify Live]
