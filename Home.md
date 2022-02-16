@@ -4,7 +4,7 @@ Welcome to the Artify Wiki!
 [Artify Live]
 
 **Directory**
-- MVP List
+- [MVP List](https://github.com/EthanLam17/artify/wiki/MVP-List)
 - Database Schema
 - Sample State
 - Frontend Routes and Components
