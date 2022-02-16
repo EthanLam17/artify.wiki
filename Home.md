@@ -1,11 +1,11 @@
 Welcome to the Artify Wiki!
 
 # Artify Design Documents
-[Artify Live]
+[Artify Live]()
 
 **Directory**
 - [MVP List](https://github.com/EthanLam17/artify/wiki/MVP-List)
-- Database Schema
-- Sample State
-- Frontend Routes and Components
-- Backend Routes
+- [Database Schema]()
+- [Sample State]()
+- [Frontend Routes and Components]()
+- [Backend Routes]()
