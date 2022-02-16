@@ -5,7 +5,7 @@ Welcome to the Artify Wiki!
 
 **Directory**
 - [MVP List](https://github.com/EthanLam17/artify/wiki/MVP-List)
-- [Database Schema]()
+- [Database Schema](https://github.com/EthanLam17/artify/wiki/Database-Schema)
 - [Sample State]()
 - [Frontend Routes and Components]()
 - [Backend Routes]()
