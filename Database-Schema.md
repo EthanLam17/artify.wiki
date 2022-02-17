@@ -2,26 +2,68 @@
 
 **`user`**
 
-|   `column name`   | `data type` |              `details`             |
-|:-----------------:|:-----------:|:----------------------------------:|
-| `id`              | integer     | primary key, not null              |
-| `email`           | string      | not null, indexed, present, unique |
-| `password_digest` | string      | not null, present                  |
-| `session_token`   | string      | not null, indexed, unique          |
-| `created_at`      | datetime    | not null                           |
-| `updated_at`      | datetime    | not null                           |
+|  **column name**  | **data type** |        **details**        |
+|:-----------------:|:-------------:|:-------------------------:|
+| `id`              | integer       | not null, primary key     |
+| `email`           | string        | not null, indexed, unique |
+| `password_digest` | string        | not null                  |
+| `session_token`   | string        | not null, indexed, unique |
+| `created_at`      | datetime      | not null                  |
+| `updated_at`      | datetime      | not null                  |
+
+- `has_many` playlists
+
+
 
 
 **`artist`**
+| **column name** | **data type** |        **details**        |
+|:---------------:|:-------------:|:-------------------------:|
+| `id`            | integer       | not null, primary key     |
+| `artist_name`   | string        | not null, indexed, unique |
+| `genre`         | string        | not null, indexed         |
+| `created_at`    | datetime      | not null                  |
+| `updated_at`    | datetime      | not null                  |
+
+- `has_many` songs
+- `has_many` albums
+
 
 
 **`song`**
+| **column name** | **data type** |           **details**          |
+|:---------------:|:-------------:|:------------------------------:|
+| `id`            | integer       | not null, primary key          |
+| `song_title`    | string        | not null, indexed              |
+| `artist_id`     | integer       | not null, indexed, foreign key |
+| `album_id`      | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+- `belongs_to` artist
+- `belongs_to` album
+
+**`playlist`**
+| **column name** | **data type** |           **details**          |
+|:---------------:|:-------------:|:------------------------------:|
+| `id`            | integer       | not null, primary key          |
+| `name`          | string        | not null, indexed, unique      |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+- `belongs_to` user
 
 
 **`album`**
+| **column name** | **data type** |           **details**          |
+|:---------------:|:-------------:|:------------------------------:|
+| `id`            | integer       | not null, primary key          |
+| `album_title`   | string        | not null, indexed, unique      |
+| `artist_id`     | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
-
-**`user`**
-
-
+- `has_many` songs
+- `belongs_to` artist
 
