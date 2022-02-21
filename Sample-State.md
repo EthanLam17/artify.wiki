@@ -1,1 +1,69 @@
 # Sample State
+```js
+{
+    entities: {
+        users: {
+           1: {
+               id: 1,
+               email: "ethanlam0@yahoo.com",
+           }, 
+           2: {
+               id: 2,
+               email: "seconduser@gmail.com"
+           }
+        },
+        songs: {
+            1: {
+                id: 1,
+                songTitle: "Bestie",
+                artistId: 11, 4, 12
+                albumId: ,
+                
+            },
+            2: {
+                id: 2,
+                songTitle: "Swervin",
+                artistId: 4, 6
+                albumId: 2,
+                
+            },
+            3: {
+                id: 3,
+                songTitle: "Say A'",
+                artistId: 4,
+                albumId: 1,
+            }
+        },
+        artists: {
+            1: {
+                id: 4,
+                artist_name: "A Boogie wit da Hoodie",
+                genre: "hiphop"
+            }
+        },
+        playlists: {
+            1: {
+                id: 1,
+                playlistName: "Liked Songs",
+                userId: 1,
+            }
+        },
+        albums: {
+            1: {
+                id: 1,
+                albumTitle: "The Bigger Artist",
+                artistId: 4,
+            },
+            2: {
+                id: 2,
+                albumTitle: "Hoodie SZN",
+                artistId: 4,
+            }
+        }
+    },
+    errors: {
+        login: ["Invalid email/password"]
+    },
+    session: {currentUserId: 1}
+}
+```
