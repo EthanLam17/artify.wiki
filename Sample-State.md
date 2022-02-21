@@ -16,21 +16,21 @@
             1: {
                 id: 1,
                 songTitle: "Bestie",
-                artistId: 11, 4, 12
+                artistId: [11, 4, 12]
                 albumId: ,
                 
             },
             2: {
                 id: 2,
                 songTitle: "Swervin",
-                artistId: 4, 6
+                artistId: [4, 6]
                 albumId: 2,
                 
             },
             3: {
                 id: 3,
                 songTitle: "Say A'",
-                artistId: 4,
+                artistId: [4],
                 albumId: 1,
             }
         },
