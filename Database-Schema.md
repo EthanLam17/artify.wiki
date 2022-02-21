@@ -44,13 +44,13 @@
 - `belongs_to` album
 
 **`playlist`**
-| **column name** | **data type** |           **details**          |
-|:---------------:|:-------------:|:------------------------------:|
-| `id`            | integer       | not null, primary key          |
-| `name`          | string        | not null, indexed, unique      |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+|      **column name**     | **data type** |           **details**          |
+|:------------------------:|:-------------:|:------------------------------:|
+| `id`                     | integer       | not null, primary key          |
+| `playlist_name`          | string        | not null, indexed, unique      |
+| `user_id`                | integer       | not null, indexed, foreign key |
+| `created_at`             | datetime      | not null                       |
+| `updated_at`             | datetime      | not null                       |
 
 - `belongs_to` user
 
