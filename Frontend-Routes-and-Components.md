@@ -17,8 +17,8 @@
 **If logged in (Main Component)** - These components will render alongside the SideNavBar
 - `/home`
 - `/search` - search for artist/song
-- `/playlist/playlistId` -  Displays playlist
+- `/playlist/:playlistId` -  Displays playlist
 - `/artist/:artistId` - Displays artist albums, songs, related material
-- 
+- `/album/:albumId` - Displays album songs, artist, song lengths
 
 
