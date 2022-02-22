@@ -10,6 +10,9 @@ Artify, a Spotify clone, is a audio streaming platform that allows users to down
   - When signing up, users will be required to input a valid email address, a valid password, verify the password, and successfully press the create account button
   - When logging in, users will be required to input the correct email/password combination that exists in the database. Failure to do so will yield error messages. 
   - If user is already logged in, user will be brought to splash page which contains a button leading to user's dashboard
+  - Displays errors:
+    + Invalid email/password combination 
+
 
 ## 3. Music Features (3 Days: 02/28/22 - 03/02/22)
   - When there is a current song, users will be allowed the following API's regarding the song:
