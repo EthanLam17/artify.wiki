@@ -21,19 +21,26 @@ Artify, a Spotify clone, is a audio streaming platform that allows users to down
     + Adjust song slider
   - Display "Song Name", "Artist Name", and "Song Art" / "Album Art" (Displays album art if available, otherwise displays Song Art)
 
-## 4. Song Options / Playlist CRUD (2 Days: 03/03/22 - 03/04/22)
+## 4. Song Options (2 Days: 03/03/22 - 03/04/22)
   - Clicking on song's options yield the following actions:
     + Add song to playlist: "Add to Playlist"
     + Navigate to Artist: "Go to Artist"
     + Navigate to Album: "Go to Album"
     + Add song to playlist: "Add to Playlist"
-  - Playlist Options: Add to existing playlist or add to new playlist
+  - Playlist Options
+    - Add to existing playlist or add to new playlist
+  
 
-## 5. Dashboard / Playlist Display (4 days: 03/05/22 - 03/08/22)
+## 5. Dashboard / Playlist CRUD (4 days: 03/05/22 - 03/08/22)
   - Displays all songs for particular album, artist, or playlist (Liked Songs is a playlist)
     + Each row of a song includes: song art, title of song, artist name, album name, duration
   - Displays side navigation bar (home, search, liked songs, playlists)
   - Plays song (selected song becomes current song) when clicked on
+  - Playlist CRUD: 
+    + Create Playlist
+    + Edit Playlist
+    + Read (Display) Playlist
+    + Delete Playlist
 
 
 ## 6. Search Artist/Song (2 days: 03/09/22 - 03/10/22)
