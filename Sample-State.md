@@ -59,6 +59,18 @@
                 albumTitle: "Hoodie SZN",
                 artistId: 4,
             }
+        },
+        playlist_songs: {
+            1: {
+                id: 1,
+                playlist_id: 1,
+                song_id: 1
+            },
+            2: {
+                id: 2,
+                playlist_id: 1,
+                song_id: 2
+            }
         }
     },
     errors: {
