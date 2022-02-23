@@ -75,4 +75,10 @@
  # `user playlist`
 
  # `playlist songs`
-
+| **column name** | **data type** |      **details**      |
+|:---------------:|:-------------:|:---------------------:|
+| `id`            | integer       | not null, primary key |
+| `playlist_id`   | integer       | not null, indexed     |
+| `song_id`       | integer       | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
