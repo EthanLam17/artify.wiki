@@ -1,10 +1,11 @@
 # Database Schema
 
- **`user`**
+ ## `user`
 
-|  **column name**  | **data type** |        **details**        |
+|  **column name**  | **data type** |       **details**         |
 |:-----------------:|:-------------:|:-------------------------:|
 | `id`              | integer       | not null, primary key     |
+| `username`        | string        | not null, indexed         |
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
@@ -16,7 +17,7 @@
 
 
 
-**`artist`**
+ ## `artist`
 | **column name** | **data type** |        **details**        |
 |:---------------:|:-------------:|:-------------------------:|
 | `id`            | integer       | not null, primary key     |
@@ -30,7 +31,7 @@
 
 
 
-**`song`**
+ # `song`
 | **column name** | **data type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 | `id`            | integer       | not null, primary key          |
@@ -43,7 +44,7 @@
 - `belongs_to` artist
 - `belongs_to` album
 
-**`playlist`**
+ # `playlist`
 |      **column name**     | **data type** |           **details**          |
 |:------------------------:|:-------------:|:------------------------------:|
 | `id`                     | integer       | not null, primary key          |
@@ -55,7 +56,7 @@
 - `belongs_to` user
 
 
-**`album`**
+ # `album`
 | **column name** | **data type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 | `id`            | integer       | not null, primary key          |
@@ -66,4 +67,12 @@
 
 - `has_many` songs
 - `belongs_to` artist
+
+ # `artist songs`
+
+ # `artist albums`
+
+ # `user playlist`
+
+ # `playlist songs`
 
