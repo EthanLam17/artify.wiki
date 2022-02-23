@@ -68,13 +68,13 @@
 - `has_many` songs
 - `belongs_to` artist
 
- # `artist songs`
+ ## `artist songs`
 
- # `artist albums`
+ ## `artist albums`
 
- # `user playlist`
+ ## `user playlist`
 
- # `playlist songs`
+ ## `playlist songs`
 | **column name** | **data type** |      **details**      |
 |:---------------:|:-------------:|:---------------------:|
 | `id`            | integer       | not null, primary key |
