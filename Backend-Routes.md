@@ -16,12 +16,15 @@
 - `GET /api/songs/:id` - return specific song
 
 ## `album`
-- `GET /api/:artist_id/albums` - return albums that belong to artist
 - `GET /api/albums/:id` - return specific album
 
+## `artist`
+- `GET /api/artists/:artist_id` - return specific artist information, including albums/singles
+
+
 ## `playlist`
-- `GET /api/playlists` - return all playlist
-- `GET /api/playlists/:id` - return selected playlist
+- `GET /api/playlists` - return all playlists
+- `GET /api/playlists/:playlist_id` - return selected playlist
 - `POST /api/playlists` - creates new playlist and saves it
 - `PATCH /api/playlists/:id` - edits existing playlist and saves it
 - `DELETE /api/playlists/:id` - deletes existing playlist
