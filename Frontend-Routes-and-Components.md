@@ -19,6 +19,10 @@
 **If logged in (Main Component)** - These components will render alongside the SideNavBar
 - `/home`
 - `/search` - search for artist/song
+  + `SearchIndex` - Immediate output from user search input
+    - `SearchSongItem`
+    - `SearchAlbumItem`
+    - `SearchArtistItem`
 - `/playlists/:playlistId` -  Displays playlist
   + `PlayListIndex` 
   + `PlayListIndexItem`
