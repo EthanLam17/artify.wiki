@@ -23,6 +23,7 @@
     - `SearchSongItem`
     - `SearchAlbumItem`
     - `SearchArtistItem`
+
 - `/playlists/:playlistId` -  Displays playlist
   + `PlayListIndex` 
   + `PlayListIndexItem`
@@ -34,4 +35,4 @@
   + `AlbumIndex`
   + `AlbumIndexItem`
 
-
+- `SongIndexItem`
