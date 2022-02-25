@@ -35,4 +35,4 @@
   + `AlbumIndex`
   + `AlbumIndexItem`
 
-- `SongIndexItem`
+- `SongIndexItem` - Songs do not have their own pages. Song components are always show on the screen however which users can interact with. 
