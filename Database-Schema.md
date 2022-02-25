@@ -69,10 +69,13 @@
 - `belongs_to` artist
 
  ## `artist songs`
-
- ## `artist albums`
-
- ## `user playlist`
+| **column name** | **data type** |      **details**      |
+|:---------------:|:-------------:|:---------------------:|
+| `id`            | integer       | not null, primary key |
+| `artist_id`     | integer       | not null, indexed     |
+| `song_id`       | integer       | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 
  ## `playlist songs`
 | **column name** | **data type** |      **details**      |
