@@ -5,10 +5,12 @@
         users: {
            1: {
                id: 1,
+               username: "ethanlam17",
                email: "ethanlam0@yahoo.com",
            }, 
            2: {
                id: 2,
+               username: "mynameis"
                email: "seconduser@gmail.com"
            }
         },
@@ -16,21 +18,18 @@
             1: {
                 id: 1,
                 songTitle: "Bestie",
-                artistsId: [11, 4, 12],
                 albumId: 0,
                 
             },
             2: {
                 id: 2,
                 songTitle: "Swervin",
-                artistsId: [4, 6],
                 albumId: 2,
                 
             },
             3: {
                 id: 3,
                 songTitle: "Say A'",
-                artistsId: [4],
                 albumId: 1,
             }
         },
@@ -70,6 +69,23 @@
                 id: 2,
                 playlist_id: 1,
                 song_id: 2
+            }
+        },
+        artist_songs: {
+            1: {
+                id: 1,
+                artist_id: 11,
+                song_id: 1
+            },
+            2: {
+                id: 2,
+                artist_id: 4,
+                song_id: 1
+            },
+            3: {
+                id: 3,
+                artist_id: 12,
+                song_id: 1
             }
         }
     },
