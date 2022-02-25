@@ -11,14 +11,23 @@
 
 **If not logged in**
 - `/` - Splash page
-- `/login` - login
-- `/signup` - signup
+  + `/login` 
+    - `login` form
+  + `/signup` 
+    - `signup` form
 
 **If logged in (Main Component)** - These components will render alongside the SideNavBar
 - `/home`
 - `/search` - search for artist/song
-- `/playlist/:playlistId` -  Displays playlist
-- `/artist/:artistId` - Displays artist albums, songs, related material
-- `/album/:albumId` - Displays album songs, artist, song lengths
+- `/playlists/:playlistId` -  Displays playlist
+  + `PlayListIndex` 
+  + `PlayListIndexItem`
+
+- `/artists/:artistId` - Displays artist albums, songs, related material
+  + `ArtistIndexItem`
+  
+- `/albums/:albumId` - Displays album songs, artist, song lengths
+  + `AlbumIndex`
+  + `AlbumIndexItem`
 
 
