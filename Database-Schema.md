@@ -1,6 +1,6 @@
 # Database Schema
 
- ## `user`
+ ## `users`
 
 |  **column name**  | **data type** |       **details**         |
 |:-----------------:|:-------------:|:-------------------------:|
@@ -17,7 +17,7 @@
 
 
 
- ## `artist`
+ ## `artists`
 | **column name** | **data type** |        **details**        |
 |:---------------:|:-------------:|:-------------------------:|
 | `id`            | integer       | not null, primary key     |
@@ -31,7 +31,7 @@
 
 
 
- # `song`
+ # `songs`
 | **column name** | **data type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 | `id`            | integer       | not null, primary key          |
@@ -44,7 +44,7 @@
 - `belongs_to` artist
 - `belongs_to` album
 
- # `playlist`
+ # `playlists`
 |      **column name**     | **data type** |           **details**          |
 |:------------------------:|:-------------:|:------------------------------:|
 | `id`                     | integer       | not null, primary key          |
@@ -56,7 +56,7 @@
 - `belongs_to` user
 
 
- # `album`
+ # `albums`
 | **column name** | **data type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 | `id`            | integer       | not null, primary key          |
