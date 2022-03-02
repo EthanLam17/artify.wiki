@@ -10,7 +10,7 @@
            }, 
            2: {
                id: 2,
-               username: "mynameis"
+               username: "mynameis",
                email: "seconduser@gmail.com"
            }
         },
