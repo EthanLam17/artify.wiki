@@ -26,7 +26,7 @@
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-- `has_many` songs
+- `has_many` songs through artist_songs
 - `has_many` albums
 
 
@@ -40,7 +40,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-- `belongs_to` artist
+
 - `belongs_to` album
 
  # `playlists`
